@@ -1,0 +1,5 @@
+package Exercicios.EnumClasses;
+
+enum StatusTarefa {
+    PENDENTE, EM_ANDAMENTO, CONCLUIDA
+}
